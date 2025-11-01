@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculatrice 🧮</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(135deg, #1f1c2c, #928dab);
+        font-family: "Poppins", sans-serif;
+      }
+
+      .calculatrice {
+        background-color: #222;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      }
+
+      #ecran {
+        width: 100%;
+        height: 60px;
+        font-size: 2em;
+        text-align: right;
+        margin-bottom: 20px;
+        border: none;
+        border-radius: 10px;
+        padding-right: 10px;
+        background-color: #333;
+        color: #00ffcc;
+      }
+
+      .touches {
+        display: grid;
+        grid-template-columns: repeat(4, 80px);
+        grid-gap: 10px;
+      }
+
+      button {
+        height: 60px;
+        font-size: 1.5em;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background-color: #444;
+        color: white;
+        transition: 0.2s;
+      }
+
+      button:hover {
+        background-color: #00ffcc;
+        color: #111;
+      }
+
+      .egal {
+        background-color: #00ffcc;
+        color: #111;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="calculatrice">
+      <input type="text" id="ecran" disabled />
+      <div class="touches">
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button>/</button>
+
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>*</button>
+
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>-</button>
+
+        <button>0</button>
+        <button>.</button>
+        <button class="egal">=</button>
+        <button>+</button>
+
+        <button colspan="4" id="clear">C</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
